@@ -8,7 +8,7 @@ Game ini gratis dan dapat dimainkan di komputer atau ponsel tanpa pendaftaran da
 
 Bubu si panda bertugas di gerbang Kota Rimba. Periksa dokumen setiap pengunjung, cocokkan dengan peraturan, lalu tentukan siapa yang boleh masuk. Ceritanya berlangsung selama tujuh hari dan memiliki enam akhir cerita. Bubu juga harus menjaga Nenek dan Dudu, kekasihnya, ketika peraturan kota makin tidak adil.
 
-![Bubu membandingkan foto pada kartu dengan wajah pengunjung](docs/periksa.png)
+![Bubu memeriksa paspor, surat izin masuk, isi tas, dan izin barang](docs/periksa.png)
 
 <img src="docs/ponsel.png" alt="Tampilan tegak di ponsel" width="280">
 
@@ -16,7 +16,7 @@ Bubu si panda bertugas di gerbang Kota Rimba. Periksa dokumen setiap pengunjung,
 
 - Bandingkan dokumen, wajah, ucapan, dan tanggal hari ini. Dokumen dapat digeser.
 - Tekan **Periksa** atau spasi, lalu pilih dua hal yang bertentangan. Pengunjung akan memberi penjelasan atau menyerahkan dokumen yang lupa diberikan.
-- Periksa dengan teliti. Nama palsu dapat berbeda satu huruf saja, dan foto palsu dapat berbeda satu tanda saja. Membandingkan dua hal yang ternyata cocok membuang waktu 10 menit.
+- Periksa dengan teliti. Cocokkan nama, nomor paspor, tanggal lahir, negara asal, masa berlaku, keperluan, cap, dan izin barang. Kacamata, topi, dan hiasan pada foto boleh berbeda. Membandingkan dua hal yang ternyata cocok membuang waktu 5 menit.
 - Beri cap **IZINKAN** atau **TOLAK**, lalu kembalikan dokumennya.
 - Pada malam hari, gunakan upah untuk membayar sewa, makanan, dan obat.
 - Tekan Esc untuk menjeda permainan. Waktu kerja dapat dibuat tanpa batas.

@@ -33,7 +33,7 @@ const mulai = konfig => {
     .then(() => { document.getElementById('muat').remove(); document.getElementById('canvas').focus(); }, gagal);
 };
 // Halaman ini dapat tersimpan di browser, jadi versi terbaru selalu ditanyakan ke server sebelum game dimuat.
-const BAWAAN = {"args": [], "canvasResizePolicy": 2, "emscriptenPoolSize": 8, "ensureCrossOriginIsolationHeaders": false, "executable": "data/eea03452/index", "experimentalVK": false, "fileSizes": {"data/eea03452/index.pck": 6601888, "data/eea03452/index.wasm": 32012415}, "focusCanvas": true, "gdextensionLibs": [], "godotPoolSize": 4}, HALAMAN = 'd336142a';
+const BAWAAN = {"args": [], "canvasResizePolicy": 2, "emscriptenPoolSize": 8, "ensureCrossOriginIsolationHeaders": false, "executable": "data/99e3892d/index", "experimentalVK": false, "fileSizes": {"data/99e3892d/index.pck": 6603104, "data/99e3892d/index.wasm": 32012415}, "focusCanvas": true, "gdextensionLibs": [], "godotPoolSize": 4}, HALAMAN = 'd336142a';
 const pasang = konfig => { const s = document.createElement('script'); s.src = konfig.executable + '.js'; s.onload = () => mulai(konfig); s.onerror = () => konfig === BAWAAN ? gagal('mesin') : pasang(BAWAAN); document.head.append(s); };
 (async () => {
   if (location.protocol === 'file:') return pesan.textContent = 'Berkas ini hanya berjalan dari situs web. Buka Gerbang-Bubu.html untuk bermain tanpa internet.';

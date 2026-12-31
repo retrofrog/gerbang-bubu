@@ -16,10 +16,14 @@ Bubu si panda bertugas di gerbang Kota Rimba. Periksa dokumen setiap pengunjung,
 
 - Bandingkan dokumen, wajah, ucapan, dan tanggal hari ini. Dokumen dapat digeser.
 - Tekan **Periksa** atau spasi, lalu pilih dua hal yang bertentangan. Pengunjung akan memberi penjelasan atau menyerahkan dokumen yang lupa diberikan.
-- Periksa dengan teliti. Cocokkan nama, nomor paspor, tanggal lahir, negara asal, masa berlaku, keperluan, cap, dan izin barang. Kacamata, topi, dan hiasan pada foto boleh berbeda. Membandingkan dua hal yang ternyata cocok membuang waktu 5 menit.
+- Periksa dengan teliti. Cocokkan nama, nomor paspor, tanggal lahir, negara asal, lambang negara, masa berlaku, keperluan, cap, dan izin barang. Kacamata, topi, dan hiasan pada foto boleh berbeda. Membandingkan dua hal yang ternyata cocok membuang waktu 5 menit.
 - Beri cap **IZINKAN** atau **TOLAK**, lalu kembalikan dokumennya.
+- Baca koran setiap pagi dan ingat paspor yang dicuri. Mulai Hari 6, tanyakan juga lama tinggal setiap pendatang.
+- Pengunjung yang ditolak dapat kembali keesokan harinya, dengan dokumen yang benar atau dengan pemalsuan baru.
 - Pada malam hari, gunakan upah untuk membayar sewa, makanan, dan obat.
 - Tekan Esc untuk menjeda permainan. Waktu kerja dapat dibuat tanpa batas.
+
+Ada sembilan pencapaian, termasuk satu untuk setiap akhir cerita. Mode Tanpa Akhir terbuka setelah cerita ditamatkan satu kali.
 
 Di ponsel, game ini dimainkan dengan posisi tegak. Tekan tab untuk berpindah dokumen. Permainan tersimpan otomatis di browser setiap pagi.
 

@@ -24,7 +24,7 @@ Bubu si panda bertugas di gerbang Kota Rimba. Periksa dokumen setiap pengunjung,
 - Tekan Esc untuk menjeda permainan. Volume dan layar penuh ada di Pengaturan.
 - Pintasan papan tik: spasi untuk Periksa, 1 untuk IZINKAN, 2 untuk TOLAK, dan Enter untuk mengembalikan dokumen.
 
-Ada sembilan pencapaian, termasuk satu untuk setiap akhir cerita. Setiap akhir cerita memiliki adegan dan epilog bergambar, yang dapat dibaca lagi dari halaman Pencapaian. Mode Tanpa Akhir terbuka setelah cerita ditamatkan satu kali.
+Ada sembilan pencapaian, termasuk satu untuk setiap akhir cerita. Jawaban pemain dalam percakapan akan diingat oleh tokoh-tokohnya. Setiap akhir cerita memiliki adegan dan epilog bergambar, yang dapat dibaca lagi dari halaman Pencapaian. Mode Endless terbuka setelah cerita ditamatkan satu kali.
 
 Di ponsel, game ini dimainkan dengan posisi tegak. Tekan tab atau geser dokumen untuk berpindah. Permainan tersimpan otomatis di browser setiap pagi.
 

@@ -16,6 +16,7 @@ Bubu si panda bertugas di gerbang Kota Rimba. Periksa dokumen setiap pengunjung,
 
 - Bandingkan dokumen, wajah, ucapan, dan tanggal hari ini. Dokumen dapat digeser.
 - Tekan **Periksa** atau spasi, lalu pilih dua hal yang bertentangan. Pengunjung akan memberi penjelasan atau menyerahkan dokumen yang lupa diberikan.
+- Tekan Tanya jika ada dokumen yang belum diserahkan, lalu pilih dokumennya. Jika pengunjung tidak memilikinya, tolak dia.
 - Periksa dengan teliti. Cocokkan nama, nomor paspor, tanggal lahir, negara asal, lambang negara, masa berlaku, keperluan, cap, dan izin barang. Kacamata, topi, dan hiasan pada foto boleh berbeda. Tidak ada batas waktu. Namun, menuduh tanpa alasan menghapus bonus bukti dari pengunjung itu.
 - Beri cap **IZINKAN** atau **TOLAK**, lalu kembalikan dokumennya.
 - Baca koran setiap pagi dan ingat paspor yang dicuri. Mulai Hari 6, tanyakan juga lama tinggal setiap pendatang.

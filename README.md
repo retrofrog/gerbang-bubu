@@ -27,6 +27,8 @@ Bubu si panda bertugas di gerbang Kota Rimba. Periksa dokumen setiap pengunjung,
 
 Ada dua belas pencapaian, termasuk satu untuk setiap akhir cerita. Jawaban pemain dalam percakapan akan diingat oleh tokoh-tokohnya. Setiap akhir cerita memiliki adegan dan epilog bergambar, yang dapat dibaca lagi dari halaman Pencapaian. Benda-benda yang ditemukan di dalam cerita disimpan di Laci Kenangan.
 
+Halaman cerita yang sudah pernah dibaca dapat dibalik dengan cepat melalui tombol Percepat. Tombol itu berhenti sendiri di halaman yang baru dan di setiap pilihan percakapan.
+
 Mode Endless terbuka setelah cerita ditamatkan satu kali. Di dalamnya ada Tantangan Harian, yaitu satu antrean yang sama untuk semua pemain setiap hari. Hasilnya dapat dibagikan kepada teman.
 
 Di ponsel, game ini dimainkan dengan posisi tegak. Tekan tab atau geser dokumen untuk berpindah. Permainan tersimpan otomatis di browser setiap pagi.
